@@ -1,0 +1,13 @@
+eureka:
+  client:
+    service-url:
+     defaultZone: http://eureka-0.eureka-service.default.svc.cluster.local:8761/eureka
+  instance:
+   hostname: eureka-0
+   prefer-ip-address: true
+spring:
+   datasource:
+     url: jdbc:mysql://localhost:3306/foodcataloguedb
+     password: root
+     username: root
+     driver-class-name: com.mysql.cj.jdbc.Driver
